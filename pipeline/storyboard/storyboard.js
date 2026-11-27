@@ -168,8 +168,8 @@ async function board() {
   function stop() { bed?.pause(); playing = false; $('play').textContent = '▶ Play'; draft?.pause?.(); seek(time); }
   $('play').addEventListener('click', () => (playing ? stop() : play()));
   // the app safe zone stays hidden; "Show safe zones" draws it (remembered per browser)
-  const showSafe = on => { $('safe').hidden = !on; $('safe-toggle').setAttribute('aria-pressed', String(on)); $('safe-toggle').textContent = on ? 'Ocultar zonas seguras' : 'Ver zonas seguras'; try { localStorage.setItem('storyboard.safe', on ? '1' : ''); } catch {} };
-  $('safe-toggle').addEventListener('click', () => showSafe($('safe').hidden));
+  const showSafe = on => { $('safe').toggleAttribute('hidden', !on); $('safe-toggle').setAttribute('aria-pressed', String(on)); $('safe-toggle').textContent = on ? 'Ocultar zonas seguras' : 'Ver zonas seguras'; try { localStorage.setItem('storyboard.safe', on ? '1' : ''); } catch {} };
+  $('safe-toggle').addEventListener('click', () => showSafe($('safe').hasAttribute('hidden')));
   try { showSafe(localStorage.getItem('storyboard.safe') === '1'); } catch { showSafe(false); }
   const scrubTo = t => { if (playing) { bed?.pause(); playing = false; $('play').textContent = '▶ Play'; draft?.pause?.(); } seek(t); };
   $('scrub').addEventListener('input', e => scrubTo(Number(e.target.value)));
@@ -244,14 +244,14 @@ async function board() {
       else if (note && mine) { if (mine.note !== note) await send('PATCH', `${api}review/marks/${mine.id}`, {note}); }
       else if (note) await send('POST', api + 'review/marks', {stage: 'storyboard', section: s.id, start: +s.start.toFixed(3), end: +Math.max(s.end, s.start + .1).toFixed(3), note, kind: 'change', ref: `${project} · scene ${s.n} ${s.id} (${secs(s.start)}–${secs(s.end)} s)`});
       seenOne(s); await refresh();
-      state.textContent = note ? '✓ Saved' : '';
+      state.textContent = note ? '✓ Guardado' : '';
     } catch (error) { state.textContent = ''; toast('No se pudo guardar: ' + error.message, true); }
   }
   function feedback(s, hook) {
     const mine = mineOf(s);
     const box = h('textarea', {rows: 1, placeholder: hook ? '¿Esto te haría dejar de deslizar? Escribe qué cambiar…' : 'Escribe qué cambiar…', 'aria-label': `Qué cambiar en la escena ${s.n}`});
     box.value = drafts[s.id] ?? mine?.note ?? ''; box.dataset.scene = s.id;
-    const state = h('span', {class: 'saved'}, mine && !drafts[s.id] ? '✓ Saved' : '');
+    const state = h('span', {class: 'saved'}, mine && !drafts[s.id] ? '✓ Guardado' : '');
     const grow = () => { box.style.height = 'auto'; box.style.height = Math.min(140, box.scrollHeight + 2) + 'px'; };
     box.addEventListener('input', () => {
       drafts[s.id] = box.value; grow(); state.textContent = '…';
