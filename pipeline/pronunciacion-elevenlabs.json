@@ -1,0 +1,6 @@
+{
+  "_nota": "Solo para ElevenLabs (lee letras, no fonemas): la palabra y cómo se escribe para que la diga bien. Una palabra por otra. Los subtítulos siguen con el guion. Lo usa pipeline/voice_elevenlabs.py.",
+  "Claude": "Clod",
+  "Code": "Coud",
+  "Codex": "Códex"
+}

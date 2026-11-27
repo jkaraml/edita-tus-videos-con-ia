@@ -1,0 +1,318 @@
+{
+ "title": "Escribe lo que quieres (dentro y fuera de GTA6)",
+ "theme": "gta6",
+ "captions": "panel-pop",
+ "footage": {
+  "file": "footage.mp4",
+  "duration": 40.227
+ },
+ "layouts": [
+  {
+   "at": 0,
+   "x": 0,
+   "y": 300,
+   "width": 1080,
+   "height": 1620,
+   "radius": 0,
+   "ramp": 0,
+   "backdrop": "#1b0f24"
+  },
+  {
+   "at": 3.64,
+   "to": "bottom",
+   "ramp": 0.3
+  },
+  {
+   "at": 1.42,
+   "x": 40,
+   "y": 330,
+   "width": 1000,
+   "height": 1500,
+   "radius": 36,
+   "ramp": 0.25,
+   "backdrop": "blur"
+  },
+  {
+   "at": 9.24,
+   "to": "bottom",
+   "ramp": 0.3
+  },
+  {
+   "at": 10.96,
+   "x": 40,
+   "y": 330,
+   "width": 1000,
+   "height": 1500,
+   "radius": 36,
+   "ramp": 0.25,
+   "backdrop": "blur"
+  },
+  {
+   "at": 11.33,
+   "x": 90,
+   "y": 380,
+   "width": 900,
+   "height": 1300,
+   "rotate": -2,
+   "radius": 30,
+   "shadow": 1,
+   "ramp": 0.3,
+   "backdrop": "blur"
+  },
+  {
+   "at": 17.24,
+   "x": 0,
+   "y": 300,
+   "width": 1080,
+   "height": 1620,
+   "radius": 0,
+   "ramp": 0,
+   "backdrop": "#1b0f24"
+  },
+  {
+   "at": 21.66,
+   "x": 40,
+   "y": 330,
+   "width": 1000,
+   "height": 1500,
+   "radius": 36,
+   "ramp": 0.25,
+   "backdrop": "blur"
+  },
+  {
+   "at": 24.16,
+   "x": 0,
+   "y": 300,
+   "width": 1080,
+   "height": 1620,
+   "radius": 0,
+   "ramp": 0,
+   "backdrop": "#1b0f24"
+  },
+  {
+   "at": 26.62,
+   "to": "bottom",
+   "ramp": 0.3
+  },
+  {
+   "at": 32.78,
+   "to": "bottom",
+   "ramp": 0.3
+  },
+  {
+   "at": 34.74,
+   "to": "bottom",
+   "ramp": 0.3
+  },
+  {
+   "at": 38.28,
+   "to": "bottom",
+   "ramp": 0.3
+  }
+ ],
+ "zooms": [
+  {
+   "start": 14.81,
+   "end": 16.09,
+   "scale": 1.1,
+   "rampIn": 0,
+   "rampOut": 0.12
+  },
+  {
+   "start": 34.07,
+   "end": 34.79,
+   "scale": 1.15,
+   "rampIn": 0,
+   "rampOut": 0.12
+  }
+ ],
+ "effects": [
+  {
+   "name": "gta6_poster",
+   "at": 0,
+   "seconds": 2.3,
+   "amount": 1,
+   "where": "all",
+   "props": {
+    "text": "ESCRIBE LO|QUE QUIERES",
+    "label": "CARGANDO"
+   }
+  },
+  {
+   "name": "cel_shade",
+   "at": 17.24,
+   "seconds": 3.0,
+   "amount": 0.85,
+   "where": "all"
+  },
+  {
+   "name": "sunset_grade",
+   "at": 17.24,
+   "seconds": 3.0,
+   "amount": 0.8,
+   "where": "all"
+  },
+  {
+   "name": "cop_lights",
+   "at": 24.16,
+   "seconds": 1.4,
+   "amount": 0.9,
+   "where": "all"
+  },
+  {
+   "name": "pop_flash",
+   "at": 26.62,
+   "seconds": 0.3,
+   "amount": 0.8,
+   "where": "all"
+  }
+ ],
+ "overlays": [
+  {
+   "piece": "overlays/terminal",
+   "start": 3.64,
+   "end": 7.27,
+   "theme": "ui/claude",
+   "props": {
+    "open": true,
+    "command": "hazme una página web sencilla para una empresa de limpieza",
+    "file": "",
+    "reply": "Haciendo tu página…",
+    "typeAt": 0.1,
+    "typeFor": 1.6,
+    "sendAt": 2.6,
+    "dropAt": 99,
+    "y": 230,
+    "h": 640,
+    "size": 33
+   }
+  },
+  {
+   "piece": "text/keyword-slam",
+   "start": 9.21,
+   "end": 10.79,
+   "props": {
+    "word": "EL RESULTADO",
+    "kicker": "No los pasos",
+    "y": 520
+   }
+  },
+  {
+   "piece": "three/palm-horizon",
+   "start": 17.21,
+   "end": 20.21,
+   "behind": "person"
+  },
+  {
+   "piece": "panels/location",
+   "start": 14.73,
+   "end": 16.44,
+   "props": {
+    "place": "Hecho con Codex",
+    "line": "MISMA IDEA",
+    "y": 1240
+   }
+  },
+  {
+   "piece": "three/reel-billboards",
+   "start": 21.63,
+   "end": 24.21,
+   "behind": "person",
+   "props": {
+    "images": [
+     "/projects/talking-head/assets/reels/01.jpg",
+     "/projects/talking-head/assets/reels/02.jpg",
+     "/projects/talking-head/assets/reels/03.jpg",
+     "/projects/talking-head/assets/reels/04.jpg",
+     "/projects/talking-head/assets/reels/05.jpg"
+    ],
+    "speed": 30
+   }
+  },
+  {
+   "piece": "three/cop-chase",
+   "start": 24.13,
+   "end": 25.53,
+   "behind": "person"
+  },
+  {
+   "piece": "panels/list",
+   "start": 27.47,
+   "end": 30.92,
+   "props": {
+    "title": "Una escuela",
+    "items": [
+     "ALUMNOS",
+     "CURSOS",
+     "VIDEOS"
+    ],
+    "x": 70,
+    "y": 330,
+    "w": 700
+   }
+  },
+  {
+   "piece": "overlays/screen-scroll",
+   "start": 32.75,
+   "end": 34.79,
+   "theme": "ui/reel-kit",
+   "props": {
+    "src": "/projects/talking-head/assets/storyboard-page-gta6.png",
+    "imgWidth": 1080,
+    "imgHeight": 5200,
+    "from": 0,
+    "to": 1400,
+    "url": "localhost:4600/pipeline/storyboard",
+    "title": "Plan por escenas"
+   }
+  },
+  {
+   "piece": "panels/bubble",
+   "start": 34.71,
+   "end": 36.31,
+   "props": {
+    "text": "¡DETENTE!",
+    "x": 110,
+    "y": 260,
+    "w": 640,
+    "size": 96,
+    "tail": [
+     560,
+     720
+    ]
+   }
+  },
+  {
+   "piece": "panels/stamp",
+   "start": 38.25,
+   "end": 39.65,
+   "props": {
+    "text": "DE LUJO",
+    "sub": "COMO APPLE",
+    "y": 520
+   }
+  }
+ ],
+ "captionTrack": [
+  {
+   "start": 0,
+   "end": 2.3,
+   "hide": true
+  },
+  {
+   "start": 3.62,
+   "end": 7.62,
+   "hide": true
+  },
+  {
+   "start": 32.45,
+   "end": 35.14,
+   "hide": true
+  },
+  {
+   "start": 37.95,
+   "end": 40.0,
+   "hide": true
+  }
+ ]
+}

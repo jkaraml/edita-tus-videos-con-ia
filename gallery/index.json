@@ -1,0 +1,70 @@
+{
+ "sections": [
+  {
+   "id": "showcase",
+   "title": "Muestrario: 100 looks, una sola toma",
+   "summary": "La misma toma del avatar de Julián en 100 casillas: efectos, estilos, luz y filtros, subtítulos, texto, 3D, gráficas, gráficos animados y apps, transiciones y cuadros de los reels terminados. Haz clic en una hoja para verla completa.",
+   "items": [
+    {
+     "title": "Hoja 16:9 (20 x 5)",
+     "src": "showcase/showcase-16x9.jpg",
+     "description": "Filas de 20, en el mismo orden que la hoja de 10 x 10."
+    },
+    {
+     "title": "Hoja de 10 x 10",
+     "src": "showcase/showcase-10x10.jpg",
+     "description": "Una categoría por fila: 1 efectos, 2 estilos, 3 luz y filtros, 4 subtítulos, 5 texto, 6 3D, 7 gráficas, 8 gráficos animados y apps, 9 transiciones, 10 reels terminados."
+    }
+   ]
+  },
+  {
+   "id": "reels",
+   "title": "Videos terminados",
+   "summary": "Videos completos hechos con esta skill, en local y sin servicios de pago.",
+   "items": [
+    {
+     "title": "Tu IA editó este video",
+     "src": "reels/claude-edited-this-video.mp4",
+     "seconds": 42.0,
+     "description": "Un video hablado de 42.0 s (revisión de calidad PASS): una toma del avatar de Julián cortada y editada por tu IA, estilo futurista con piezas prestadas de gta6 y modern y de los kits de Claude; 8 gráficos, 14 cambios de encuadre y los efectos gta6_poster, text_behind_slice, cop_lights, reel_flythrough y color_grade. Proyecto: projects/editado-futurista."
+    },
+    {
+     "title": "Tu IA editó todo este video (Editorial)",
+     "src": "reels/claude-edited-this-video-editorial.mp4",
+     "seconds": 29.0,
+     "description": "Un video hablado de 29.0 s en el estilo Editorial (fondo vino con cuadrícula): una toma cortada por tu IA, 6 gráficos de revista (titular, índice, nota al margen, cita) y los efectos text_behind_slice, color_grade y cop_lights. Proyecto: projects/editado-editorial."
+    },
+    {
+     "title": "Tu IA editó este video (Modern)",
+     "src": "reels/claude-edited-this-video-modern.mp4",
+     "seconds": 42.0,
+     "description": "Un video hablado de 42.0 s en el estilo Modern: la misma toma de «Tu IA editó este video», editada otra vez con un título detrás de la persona, un póster estilo GTA6, la terminal de Claude Code, un vuelo entre reels y una lista tachada; 8 gráficos y 4 efectos. Proyecto: projects/editado-modern."
+    },
+    {
+     "title": "Escribe lo que quieres (dentro y fuera de GTA6)",
+     "src": "reels/craziest-claude-gta6.mp4",
+     "seconds": 40.2,
+     "description": "Un video hablado de 40.2 s (revisión de calidad PASS) que entra y sale del estilo GTA6: póster de portada en el gancho, escenas 3D detrás de la persona, la terminal de Claude Code y la página del plan por escenas en pantalla. Es el ejemplo examples/talking-head."
+    },
+    {
+     "title": "Una carpeta por proyecto (sin cámara, hongo narrador)",
+     "src": "reels/career-ops-mushroom.mp4",
+     "seconds": 27.5,
+     "description": "Un video sin cámara de 27.5 s en el estilo Minimal (modo charcoal): 13 escenas animadas con la voz clonada de Julián y el hongo narrador que mueve la boca con las palabras. Sin música: el proyecto no trae. Proyecto: projects/carpeta-por-proyecto."
+    },
+    {
+     "title": "Tu IA ya puede editar tus videos gratis (cómo se usa, hongo narrador)",
+     "src": "reels/contentskills-howto.mp4",
+     "seconds": 46.3,
+     "description": "Un video sin cámara de 46.3 s con el look de la app de Claude (estilo Minimal, charcoal y marfil): 24 escenas de una frase con la voz clonada de Julián (el ejemplo se rehace gratis con Kokoro em_alex), el hongo narrador abajo a la izquierda y un gancho con tomas reales antes y después. Es el ejemplo examples/faceless-ai-voice."
+    },
+    {
+     "title": "20 efectos de la biblioteca",
+     "src": "reels/library-showcase-20.mp4",
+     "seconds": 60.6,
+     "description": "Una muestra de efectos de 60.6 s con el look de la app de Claude: cada efecto se pide como /efecto <nombre> en la caja de tu IA y luego llena la pantalla; cierra con «Comenta EFECTOS» y la cuadrícula de los 20. 16 sobre la toma del avatar de Julián (gta6-poster, texto cortado, vuelo de reels, luces de patrulla, color, ADN, Claude Code, título detrás, ciudad, túnel, lluvia de billetes, cubos, globo, holograma, líneas de luz, prompt flotante) y 4 en 3D solos (terreno neón, orbe, horizonte, barras 3D). Proyecto: projects/efectos-20."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "contentskills",
+  "version": "1.0.0",
+  "description": "ContentSkills (versión modificada en español): make and publish content with a coding agent. Short vertical videos (faceless narrated videos and talking-head edits, rendered locally) plus writing skills: brand brief, post writer, grader, hooks, repurpose and scheduling.",
+  "author": {
+    "name": "Julián (GoodJuju)"
+  },
+  "homepage": "https://github.com/jkaraml/edita-tus-videos-con-ia",
+  "repository": "https://github.com/jkaraml/edita-tus-videos-con-ia",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "video",
+    "video-editing",
+    "reels",
+    "tiktok",
+    "shorts",
+    "captions",
+    "content"
+  ]
+}

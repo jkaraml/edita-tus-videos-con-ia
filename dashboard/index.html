@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tablero · Editor de video</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme-studio.css">
+</head>
+<body>
+<aside id="sidebar">
+  <a class="brand" href="#top"><span>Editor de video</span>Tablero</a>
+  <section class="mine" aria-label="Mis videos">
+    <h2>Mis videos</h2>
+    <ol id="mine" data-limit="3"><li class="empty">Cargando…</li></ol>
+    <div class="mine-foot"><a class="see-all" id="see-all" href="/dashboard/videos.html" hidden>Ver todos</a><a class="gallery-link" href="/dashboard/gallery.html">Galería</a></div>
+  </section>
+  <div class="lib-h"><h2>Biblioteca</h2><select id="themes" class="theme-pick" aria-label="Estilo"></select></div>
+  <input id="search" type="search" placeholder="Buscar piezas…" aria-label="Buscar piezas">
+  <nav id="nav" aria-label="Categorías"></nav>
+</aside>
+<main id="top">
+  <header class="hero">
+    <h1>Las piezas</h1>
+    <p id="tally">Cargando la biblioteca…</p>
+  </header>
+  <div id="sections"></div>
+  <p id="empty" hidden>Nada coincide con ese filtro.</p>
+</main>
+<dialog id="modal" aria-label="Detalle de la pieza">
+  <button class="close" aria-label="Cerrar">×</button>
+  <div class="modal-body">
+    <div class="modal-stage" id="modal-stage"></div>
+    <div class="modal-info" id="modal-info"></div>
+  </div>
+</dialog>
+<script type="module" src="my-videos.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

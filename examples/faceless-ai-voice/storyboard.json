@@ -1,0 +1,1730 @@
+{
+ "title": "Tu IA ya puede editar tus videos gratis (cómo se usa)",
+ "theme": "minimal",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "captions": "top-line",
+ "captionPlacement": "fixed",
+ "lead": 0,
+ "presenter": {
+  "name": "mushroom",
+  "x": 220,
+  "height": 460,
+  "bottom": -20,
+  "room": 0.8
+ },
+ "voice": {
+  "provider": "kokoro",
+  "voice": "em_alex",
+  "speed": 1.1
+ },
+ "sections": [
+  {
+   "id": "hook",
+   "title": "Gancho",
+   "shots": [
+    "hook",
+    "how",
+    "skip",
+    "skipped"
+   ],
+   "job": "hook"
+  },
+  {
+   "id": "steps",
+   "title": "Cinco pasos",
+   "shots": [
+    "one",
+    "chatgpt",
+    "type",
+    "install",
+    "two",
+    "inputs",
+    "phone",
+    "three",
+    "scenes",
+    "extras",
+    "four",
+    "play",
+    "change",
+    "fixes",
+    "five",
+    "face",
+    "note"
+   ],
+   "job": "demo"
+  },
+  {
+   "id": "ask",
+   "title": "Cierre y llamado",
+   "shots": [
+    "director",
+    "editor",
+    "cta"
+   ],
+   "job": "ask"
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook",
+   "narration": "Tu IA ya puede editar todos tus videos gratis.",
+   "duration": 2.641,
+   "emphasis": {
+    "ia": 1,
+    "editar": 2,
+    "gratis": 3
+   },
+   "tone": "charcoal",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.29,
+      "amp": 0.3
+     },
+     {
+      "at": 0.894,
+      "amp": 0.55
+     },
+     {
+      "at": 1.892,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": 0,
+     "gain": -14
+    },
+    {
+     "name": "impact",
+     "at": 0.894,
+     "gain": -15
+    },
+    {
+     "name": "sparkle",
+     "at": 1.614,
+     "gain": -18
+    },
+    {
+     "name": "stamp",
+     "at": 1.892,
+     "gain": -13
+    },
+    {
+     "name": "coin",
+     "at": 2.142,
+     "gain": -16
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/real-wall",
+      "props": {
+       "clips": [
+        {
+         "raw": "projects/faceless-ai-voice/assets/clips/0-raw.jpg",
+         "edited": "projects/faceless-ai-voice/assets/clips/0-edited.jpg"
+        },
+        {
+         "raw": "projects/faceless-ai-voice/assets/clips/1-raw.jpg",
+         "edited": "projects/faceless-ai-voice/assets/clips/1-edited.jpg"
+        },
+        {
+         "raw": "projects/faceless-ai-voice/assets/clips/2-raw.jpg",
+         "edited": "projects/faceless-ai-voice/assets/clips/2-edited.jpg"
+        },
+        {
+         "raw": "projects/faceless-ai-voice/assets/clips/3-raw.jpg",
+         "edited": "projects/faceless-ai-voice/assets/clips/3-edited.jpg"
+        },
+        {
+         "raw": "projects/faceless-ai-voice/assets/clips/4-raw.jpg",
+         "edited": "projects/faceless-ai-voice/assets/clips/4-edited.jpg"
+        },
+        {
+         "raw": "projects/faceless-ai-voice/assets/clips/5-raw.jpg",
+         "edited": "projects/faceless-ai-voice/assets/clips/5-edited.jpg"
+        }
+       ],
+       "clipW": 260,
+       "y": 100,
+       "editAt": 0.1,
+       "editDone": 1.914,
+       "stamp": "GRATIS",
+       "stampAt": 1.892,
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "narration": "Así es como lo uso.",
+   "duration": 1.387,
+   "emphasis": {
+    "así": 2,
+    "uso": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.55
+     },
+     {
+      "at": 0.836,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "swish",
+     "at": 0,
+     "gain": -16
+    },
+    {
+     "name": "sparkle",
+     "at": 0.836,
+     "gain": -18
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/before-after",
+      "props": {
+       "before": "Antes",
+       "after": "Después",
+       "caption": "MI MEJOR TRUCO",
+       "raw": "projects/faceless-ai-voice/assets/clips/big-raw.jpg",
+       "edited": "projects/faceless-ai-voice/assets/clips/big-edited.jpg",
+       "splitAt": 0,
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "skip",
+   "narration": "Y el paso que hace que tus videos se vean bien",
+   "duration": 2.501,
+   "emphasis": {
+    "paso": 1,
+    "bien": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.383,
+      "amp": 0.3
+     },
+     {
+      "at": 1.858,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "pop",
+     "at": 0.05,
+     "gain": -18
+    },
+    {
+     "name": "pop",
+     "at": 0.3,
+     "gain": -18
+    },
+    {
+     "name": "pop",
+     "at": 0.55,
+     "gain": -18
+    },
+    {
+     "name": "pop",
+     "at": 0.8,
+     "gain": -18
+    },
+    {
+     "name": "pop",
+     "at": 1.05,
+     "gain": -18
+    },
+    {
+     "name": "thump",
+     "at": 1.858,
+     "gain": -15
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/step-rail",
+      "props": {
+       "title": "5 pasos",
+       "steps": [
+        {
+         "label": "Instálalo",
+         "at": 0.05
+        },
+        {
+         "label": "Pídelo",
+         "at": 0.3
+        },
+        {
+         "label": "Lo planea",
+         "at": 0.55
+        },
+        {
+         "label": "Míralo",
+         "at": 0.8
+        },
+        {
+         "label": "Hazlo",
+         "at": 1.05
+        }
+       ],
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "skipped",
+   "narration": "es el que casi todos se saltan.",
+   "duration": 1.898,
+   "emphasis": {
+    "todos": 1,
+    "saltan": 3
+   },
+   "tone": "charcoal",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.929,
+      "amp": 0.3
+     },
+     {
+      "at": 1.289,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "stamp",
+     "at": 1.289,
+     "gain": -14
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/step-rail",
+      "props": {
+       "title": "5 pasos",
+       "steps": [
+        {
+         "label": "Instálalo",
+         "at": 0
+        },
+        {
+         "label": "Pídelo",
+         "at": 0
+        },
+        {
+         "label": "Lo planea",
+         "at": 0
+        },
+        {
+         "label": "Míralo",
+         "at": 0
+        },
+        {
+         "label": "Hazlo",
+         "at": 0
+        }
+       ],
+       "tagIndex": 3,
+       "tag": "SE LO SALTAN",
+       "tagAt": 1.289,
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "narration": "Paso uno. Abre Claude Code,",
+   "duration": 1.898,
+   "emphasis": {
+    "uno": 1,
+    "claude": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.441,
+      "amp": 0.3
+     },
+     {
+      "at": 1.091,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "click",
+     "at": 0.801,
+     "gain": -15
+    },
+    {
+     "name": "pop_hi",
+     "at": 1.091,
+     "gain": -18
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/glow-icon",
+      "props": {
+       "icon": "✳",
+       "tile": [
+        "#ff9a3d",
+        "#f05a14"
+       ],
+       "glow": "rgba(255,122,26,.75)",
+       "label": "Claude Code",
+       "sub": "paso uno",
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "chatgpt",
+   "narration": "o Codex,",
+   "duration": 1.108,
+   "emphasis": {
+    "codex": 3
+   },
+   "tone": "charcoal",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.267,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "swish",
+     "at": 0.167,
+     "gain": -16
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/app-pair",
+      "props": {
+       "a": {
+        "icon": "✳",
+        "tile": [
+         "#ff9a3d",
+         "#f05a14"
+        ],
+        "label": "Claude Code"
+       },
+       "b": {
+        "icon": "icon:bolt",
+        "tile": [
+         "#34d399",
+         "#10a37f"
+        ],
+        "label": "Codex"
+       },
+       "word": "o",
+       "inAt": 0.167,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "type",
+   "narration": "y escribe: instala este editor de video.",
+   "duration": 2.083,
+   "emphasis": {
+    "escribe": 1,
+    "instala": 3
+   },
+   "tone": "charcoal",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.267,
+      "amp": 0.3
+     },
+     {
+      "at": 0.697,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "key_run",
+     "at": 0.597,
+     "gain": -16
+    },
+    {
+     "name": "click",
+     "at": 1.902,
+     "gain": -15
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "overlays/terminal",
+      "theme": "ui/claude",
+      "props": {
+       "command": "Instala este editor de video: https://github.com/jkaraml/edita-tus-videos-con-ia",
+       "reply": "Instalando el editor de video…",
+       "launchAt": 0,
+       "typeAt": 0.267,
+       "typeFor": 1.2,
+       "sendAt": 1.902,
+       "dropAt": 99,
+       "y": 440
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "install",
+   "narration": "Instala todo por ti.",
+   "duration": 1.526,
+   "emphasis": {
+    "instala": 1,
+    "todo": 3
+   },
+   "tone": "light",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.3
+     },
+     {
+      "at": 0.592,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "ding",
+     "at": 0,
+     "gain": -19
+    },
+    {
+     "name": "ding",
+     "at": 0.592,
+     "gain": -19
+    },
+    {
+     "name": "ding",
+     "at": 1.033,
+     "gain": -19
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/check-rows",
+      "props": {
+       "title": "Instalando",
+       "sub": "editor de video · instalación",
+       "status": "running",
+       "settle": 0.25,
+       "badge": null,
+       "popAt": 0,
+       "rows": [
+        {
+         "icon": "bolt",
+         "label": "Herramientas de video",
+         "chip": "LISTO",
+         "tone": "green",
+         "at": 0
+        },
+        {
+         "icon": "star",
+         "label": "Estilos y efectos",
+         "chip": "LISTO",
+         "tone": "green",
+         "at": 0.592
+        },
+        {
+         "icon": "doc",
+         "label": "Subtítulos y voz",
+         "chip": "LISTO",
+         "tone": "green",
+         "at": 1.033
+        }
+       ],
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "narration": "Paso dos. Dile qué quieres.",
+   "duration": 1.758,
+   "emphasis": {
+    "dos": 1,
+    "dile": 2,
+    "quieres": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.673,
+      "amp": 0.55
+     },
+     {
+      "at": 1.068,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "key_run",
+     "at": 0.673,
+     "gain": -18
+    },
+    {
+     "name": "pop",
+     "at": 1.068,
+     "gain": -16
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "overlays/prompt",
+      "theme": "ui/claude",
+      "props": {
+       "text": "Haz un video sobre mi app",
+       "typeAt": 0,
+       "typeFor": 0.9,
+       "sendAt": 1.168,
+       "y": 820
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "inputs",
+   "narration": "Un tema, un guion o un video tuyo",
+   "duration": 2.223,
+   "emphasis": {
+    "tema": 1,
+    "guion": 1,
+    "video": 3
+   },
+   "tone": "light",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.383,
+      "amp": 0.3
+     },
+     {
+      "at": 0.882,
+      "amp": 0.3
+     },
+     {
+      "at": 1.347,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "pop",
+     "at": 0.383,
+     "gain": -15
+    },
+    {
+     "name": "pop",
+     "at": 0.882,
+     "gain": -15
+    },
+    {
+     "name": "pop",
+     "at": 1.347,
+     "gain": -15
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/tile-pool",
+      "props": {
+       "title": "Dale",
+       "sub": "cualquiera de estos",
+       "cols": 3,
+       "popAt": 0,
+       "tiles": [
+        {
+         "icon": "icon:star",
+         "label": "Un tema",
+         "at": 0.383
+        },
+        {
+         "icon": "icon:doc",
+         "label": "Un guion",
+         "at": 0.882
+        },
+        {
+         "icon": "icon:user",
+         "label": "Un video tuyo",
+         "at": 1.347
+        }
+       ],
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "narration": "hablándole a tu teléfono.",
+   "duration": 1.433,
+   "emphasis": {
+    "hablándole": 1,
+    "teléfono": 3
+   },
+   "tone": "light",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.3
+     },
+     {
+      "at": 0.731,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "blip_up",
+     "at": 0.05,
+     "gain": -18
+    },
+    {
+     "name": "pop",
+     "at": 0.731,
+     "gain": -16
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/phone-talk",
+      "props": {
+       "chipText": "También sirve",
+       "chipAt": 0.731,
+       "popAt": 0,
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "narration": "Paso tres. Planea todo tu video,",
+   "duration": 2.223,
+   "emphasis": {
+    "tres": 1,
+    "planea": 2,
+    "todo": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.418,
+      "amp": 0.3
+     },
+     {
+      "at": 0.906,
+      "amp": 0.55
+     },
+     {
+      "at": 1.265,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "key_run",
+     "at": 0.906,
+     "gain": -20
+    },
+    {
+     "name": "tick",
+     "at": 1.406,
+     "gain": -18
+    },
+    {
+     "name": "tick",
+     "at": 1.656,
+     "gain": -18
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "overlays/worklog",
+      "theme": "ui/claude",
+      "props": {
+       "title": "Planeando tu video...",
+       "label": "PLAN",
+       "doneAt": 1.867,
+       "done": "Listo",
+       "steps": [
+        {
+         "label": "Escribe las escenas",
+         "detail": "",
+         "at": 0
+        },
+        {
+         "label": "Elige los gráficos",
+         "detail": "",
+         "at": 0.906
+        },
+        {
+         "label": "Los pone al ritmo de tu voz",
+         "detail": "",
+         "at": 1.265
+        },
+        {
+         "label": "Pone los subtítulos",
+         "detail": "",
+         "at": 1.567
+        }
+       ]
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "scenes",
+   "narration": "escena por escena,",
+   "duration": 1.34,
+   "emphasis": {
+    "escena": 2
+   },
+   "tone": "light",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.55
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "swish",
+     "at": 0.02,
+     "gain": -18
+    },
+    {
+     "name": "swish",
+     "at": 0.36,
+     "gain": -18
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/scene-deck",
+      "props": {
+       "cards": [
+        {
+         "label": "Gancho",
+         "at": 0.02
+        },
+        {
+         "label": "Paso 1",
+         "at": 0.19
+        },
+        {
+         "label": "Paso 2",
+         "at": 0.36000000000000004
+        },
+        {
+         "label": "Cierre",
+         "at": 0.53
+        }
+       ],
+       "popAt": 0,
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "extras",
+   "narration": "con animaciones, subtítulos y efectos de sonido.",
+   "duration": 2.873,
+   "emphasis": {
+    "animaciones": 1,
+    "subtítulos": 1,
+    "efectos": 3
+   },
+   "tone": "light",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.313,
+      "amp": 0.3
+     },
+     {
+      "at": 1.126,
+      "amp": 0.3
+     },
+     {
+      "at": 1.741,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "swish",
+     "at": 0.313,
+     "gain": -18
+    },
+    {
+     "name": "swish",
+     "at": 1.126,
+     "gain": -18
+    },
+    {
+     "name": "swish",
+     "at": 1.741,
+     "gain": -18
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/doc-burst",
+      "props": {
+       "source": "Tu video",
+       "popAt": 0,
+       "items": [
+        {
+         "icon": "star",
+         "title": "Animaciones",
+         "sub": "en cada escena",
+         "at": 0.313
+        },
+        {
+         "icon": "doc",
+         "title": "Subtítulos",
+         "sub": "palabra por palabra",
+         "at": 1.126
+        },
+        {
+         "icon": "send",
+         "title": "Efectos de sonido",
+         "sub": "en cada golpe",
+         "at": 1.741
+        }
+       ],
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "four",
+   "narration": "Paso cuatro. Abre la vista previa,",
+   "duration": 2.176,
+   "emphasis": {
+    "cuatro": 1,
+    "previa": 3
+   },
+   "tone": "light",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.36,
+      "amp": 0.3
+     },
+     {
+      "at": 1.498,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "click",
+     "at": 0.952,
+     "gain": -15
+    },
+    {
+     "name": "whoosh_fast",
+     "at": 1.498,
+     "gain": -18
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/screenshot",
+      "props": {
+       "src": "projects/faceless-ai-voice/assets/storyboard-page.png",
+       "aspect": 1.5555555555555556,
+       "title": "Tu plan por escenas",
+       "height": 760,
+       "zoom": [
+        1,
+        1.15
+       ],
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        0.2
+       ],
+       "moveFor": 1.4,
+       "chips": [
+        {
+         "text": "Tu plan por escenas",
+         "tone": "blue",
+         "at": 1.498
+        }
+       ],
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "play",
+   "narration": "mira cómo se ve,",
+   "duration": 1.247,
+   "emphasis": {
+    "ve": 3
+   },
+   "tone": "charcoal",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.766,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "click",
+     "at": 0.716,
+     "gain": -14
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/player-scrub",
+      "props": {
+       "title": "Vista previa",
+       "playAt": 0.716,
+       "total": 47,
+       "popAt": 0,
+       "labels": [
+        "Gancho",
+        "Paso 1",
+        "Paso 2",
+        "Paso 3",
+        "Cierre"
+       ],
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "narration": "y deja una nota en la escena que no te guste.",
+   "duration": 2.408,
+   "emphasis": {
+    "deja": 1,
+    "nota": 3,
+    "escena": 1
+   },
+   "tone": "light",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.313,
+      "amp": 0.3
+     },
+     {
+      "at": 0.673,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "click",
+     "at": 0.673,
+     "gain": -14
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/timeline-fix",
+      "props": {
+       "title": "Tu video",
+       "scenes": [
+        "Gancho",
+        "Paso 1",
+        "Paso 2",
+        "Paso 3",
+        "Cierre"
+       ],
+       "change": "Cambiar",
+       "index": 1,
+       "markAt": 0.673,
+       "popAt": 0,
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "fixes",
+   "narration": "Arregla solo esa escena.",
+   "duration": 1.48,
+   "emphasis": {
+    "arregla": 2,
+    "escena": 3
+   },
+   "tone": "light",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.55
+     },
+     {
+      "at": 0.929,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "key_run",
+     "at": 0,
+     "gain": -19
+    },
+    {
+     "name": "ding",
+     "at": 0.929,
+     "gain": -14
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/timeline-fix",
+      "props": {
+       "title": "Tu video",
+       "scenes": [
+        "Gancho",
+        "Paso 1",
+        "Paso 2",
+        "Paso 3",
+        "Cierre"
+       ],
+       "change": "Cambiar",
+       "index": 1,
+       "markAt": -1,
+       "fixAt": 0,
+       "fixFor": 0.5,
+       "doneAt": 0.929,
+       "seconds": "28",
+       "popAt": -1,
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "five",
+   "narration": "Paso cinco. Presiona Hacer mi video.",
+   "duration": 2.083,
+   "emphasis": {
+    "cinco": 1,
+    "presiona": 2,
+    "video": 3
+   },
+   "tone": "light",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.372,
+      "amp": 0.3
+     },
+     {
+      "at": 0.731,
+      "amp": 0.55
+     },
+     {
+      "at": 1.486,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "pop_hi",
+     "at": 0.731,
+     "gain": -20
+    },
+    {
+     "name": "click",
+     "at": 1.486,
+     "gain": -14
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/submit-button",
+      "props": {
+       "title": "Tu video",
+       "fields": [
+        "Guion",
+        "Voz",
+        "Escenas",
+        "Subtítulos"
+       ],
+       "button": "Hacer mi video",
+       "done": "Haciéndolo…",
+       "lock": "Tú decides",
+       "ai": "Tu IA",
+       "you": "Tú",
+       "popAt": 0,
+       "fieldStep": 0.07,
+       "blockAt": 0.372,
+       "youAt": 1.486,
+       "mode": "claude"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "narration": "Revisa que ningún texto te tape la cara.",
+   "duration": 2.083,
+   "emphasis": {
+    "revisa": 1,
+    "texto": 1,
+    "cara": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.3
+     },
+     {
+      "at": 0.871,
+      "amp": 0.3
+     },
+     {
+      "at": 1.614,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "blip_up",
+     "at": 0,
+     "gain": -17
+    },
+    {
+     "name": "swish",
+     "at": 1.514,
+     "gain": -16
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/face-scan",
+      "props": {
+       "caption": "PALABRAS GRANDES",
+       "scanAt": 0,
+       "moveAt": 1.514,
+       "rows": [
+        {
+         "label": "Cara encontrada",
+         "at": 0.871
+        },
+        {
+         "label": "Texto fuera de la cara",
+         "at": 1.614
+        }
+       ],
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "note",
+   "narration": "Y si quieres algo distinto, deja una nota.",
+   "duration": 2.269,
+   "emphasis": {
+    "distinto": 2,
+    "nota": 3
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.824,
+      "amp": 0.55
+     },
+     {
+      "at": 1.683,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "key_run",
+     "at": 0.36,
+     "gain": -18
+    },
+    {
+     "name": "pop_hi",
+     "at": 0.824,
+     "gain": -20
+    },
+    {
+     "name": "whoosh",
+     "at": 1.883,
+     "gain": -17
+    },
+    {
+     "name": "ding",
+     "at": 2.483,
+     "gain": -17
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/note-fly",
+      "props": {
+       "text": "haz el gancho más rápido",
+       "typeAt": 0.36,
+       "typeFor": 0.8,
+       "sendAt": 1.733,
+       "target": "Escena 1",
+       "done": "Listo",
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "director",
+   "narration": "Ahora tú diriges.",
+   "duration": 1.387,
+   "emphasis": {
+    "diriges": 3,
+    "ahora": 1
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0,
+      "amp": 0.3
+     },
+     {
+      "at": 0.546,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "punch",
+     "at": 0.546,
+     "gain": -14
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/clapper",
+      "props": {
+       "role": "DIRECCIÓN",
+       "name": "TÚ",
+       "scene": "ESCENA 1",
+       "snapAt": 0.546,
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "editor",
+   "narration": "No editas.",
+   "duration": 1.108,
+   "emphasis": {
+    "no": 1,
+    "editas": 3
+   },
+   "tone": "charcoal",
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.325,
+      "amp": 0.9
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "whoosh_fast",
+     "at": -0.12,
+     "gain": -16
+    },
+    {
+     "name": "glitch",
+     "at": 0.275,
+     "gain": -16
+    },
+    {
+     "name": "thump",
+     "at": 0.775,
+     "gain": -16
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/timeline-kill",
+      "props": {
+       "title": "Línea de edición",
+       "tracks": [
+        "Video",
+        "Subtítulos",
+        "Música",
+        "Sonido"
+       ],
+       "killAt": 0.275,
+       "popAt": 0,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "narration": "Comenta VIDEO y te mando la liga.",
+   "duration": 3.144,
+   "emphasis": {
+    "video": 3,
+    "liga": 1
+   },
+   "tone": "charcoal",
+   "transition": {
+    "name": "punch_zoom",
+    "seconds": 0.2
+   },
+   "camera": {
+    "push": 0.05,
+    "kicks": [
+     {
+      "at": 0.511,
+      "amp": 0.9
+     },
+     {
+      "at": 1.382,
+      "amp": 0.3
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "name": "key_run",
+     "at": 0,
+     "gain": -20
+    },
+    {
+     "name": "thump",
+     "at": 0.511,
+     "gain": -15
+    },
+    {
+     "name": "whoosh_fast",
+     "at": 0.813,
+     "gain": -17
+    }
+   ],
+   "candidates": [
+    {
+     "background": {
+      "piece": "scenes/comment-cta",
+      "props": {
+       "title": "Comentarios",
+       "word": "VIDEO",
+       "reply": "¡Listo! Revisa tus mensajes",
+       "popAt": 0,
+       "typeAt": 0,
+       "sendAt": 0.813,
+       "replyAt": 1.01,
+       "mode": "charcoal"
+      }
+     },
+     "status": "usable"
+    }
+   ]
+  }
+ ]
+}

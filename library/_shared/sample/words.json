@@ -1,0 +1,178 @@
+{
+ "language": "es",
+ "source": "clip.mp4",
+ "transcriber": "faster-whisper small (local)",
+ "duration": 10.368,
+ "words": [
+  {
+   "text": "Despu\u00e9s,",
+   "start": 0.37,
+   "end": 1.05
+  },
+  {
+   "text": "eliges",
+   "start": 1.29,
+   "end": 1.49
+  },
+  {
+   "text": "el",
+   "start": 1.49,
+   "end": 1.65
+  },
+  {
+   "text": "modelo,",
+   "start": 1.65,
+   "end": 1.93
+  },
+  {
+   "text": "la",
+   "start": 2.27,
+   "end": 2.41
+  },
+  {
+   "text": "IA",
+   "start": 2.41,
+   "end": 2.65
+  },
+  {
+   "text": "que",
+   "start": 2.65,
+   "end": 2.79
+  },
+  {
+   "text": "hace",
+   "start": 2.79,
+   "end": 2.89
+  },
+  {
+   "text": "el",
+   "start": 2.89,
+   "end": 2.99
+  },
+  {
+   "text": "trabajo.",
+   "start": 2.99,
+   "end": 3.35
+  },
+  {
+   "text": "Haiku",
+   "start": 4.03,
+   "end": 4.41
+  },
+  {
+   "text": "es",
+   "start": 4.41,
+   "end": 4.57
+  },
+  {
+   "text": "el",
+   "start": 4.57,
+   "end": 4.65
+  },
+  {
+   "text": "m\u00e1s",
+   "start": 4.65,
+   "end": 4.79
+  },
+  {
+   "text": "barato,",
+   "start": 4.79,
+   "end": 5.17
+  },
+  {
+   "text": "Sonnet",
+   "start": 5.55,
+   "end": 5.95
+  },
+  {
+   "text": "es",
+   "start": 5.95,
+   "end": 6.13
+  },
+  {
+   "text": "el",
+   "start": 6.13,
+   "end": 6.25
+  },
+  {
+   "text": "de",
+   "start": 6.25,
+   "end": 6.33
+  },
+  {
+   "text": "enmedio,",
+   "start": 6.33,
+   "end": 6.75
+  },
+  {
+   "text": "y",
+   "start": 7.21,
+   "end": 7.27
+  },
+  {
+   "text": "Opus",
+   "start": 7.27,
+   "end": 7.61
+  },
+  {
+   "text": "es",
+   "start": 7.61,
+   "end": 7.77
+  },
+  {
+   "text": "el",
+   "start": 7.77,
+   "end": 7.87
+  },
+  {
+   "text": "m\u00e1s",
+   "start": 7.87,
+   "end": 8.07
+  },
+  {
+   "text": "caro",
+   "start": 8.07,
+   "end": 8.33
+  },
+  {
+   "text": "de",
+   "start": 8.33,
+   "end": 8.37
+  },
+  {
+   "text": "los",
+   "start": 8.37,
+   "end": 8.51
+  },
+  {
+   "text": "tres,",
+   "start": 8.51,
+   "end": 8.71
+  },
+  {
+   "text": "pero",
+   "start": 9.01,
+   "end": 9.15
+  },
+  {
+   "text": "tambi\u00e9n",
+   "start": 9.15,
+   "end": 9.51
+  },
+  {
+   "text": "el",
+   "start": 9.51,
+   "end": 9.77
+  },
+  {
+   "text": "m\u00e1s",
+   "start": 9.77,
+   "end": 9.95
+  },
+  {
+   "text": "poderoso.",
+   "start": 9.95,
+   "end": 10.33
+  }
+ ]
+}

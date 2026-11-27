@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrador</title>
+<link rel="stylesheet" href="/dashboard/style.css">
+<link rel="stylesheet" href="player.css">
+</head>
+<body class="draft">
+<div id="viewer"><div id="frame"></div></div>
+<aside id="panel">
+  <a class="back" href="/dashboard/">← Tablero</a>
+  <a class="back" id="review" href="/pipeline/review/">Revisar el video terminado →</a>
+  <h1 id="title">Borrador</h1>
+  <p id="note"></p>
+  <div class="ctl"><button id="play">Reproducir</button><input id="scrub" type="range" min="0" max="1" step="0.01" value="0" aria-label="Recorrer"><output id="time">0.0s</output></div>
+  <div class="chips" id="cuts">
+    <button class="chip" data-cut="all" aria-pressed="true">Revisar cada escena</button>
+    <button class="chip" data-cut="usable" aria-pressed="false">Ver el corte</button>
+  </div>
+  <ol id="shots"></ol>
+  <p class="foot" id="next"></p>
+</aside>
+<script type="module" src="player.js"></script>
+</body>
+</html>

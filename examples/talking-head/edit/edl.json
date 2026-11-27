@@ -1,0 +1,266 @@
+{
+ "source": "../pruebas/fuente/galeria/toma-gta6.mp4",
+ "output": "clean.mp4",
+ "fps": 25,
+ "duration": {
+  "before": 45.2,
+  "after": 40.24
+ },
+ "settings": {
+  "gap": 0.15,
+  "padIn": 0.07,
+  "padOut": 0.1,
+  "padEnd": 0.22,
+  "audioFade": 0.008,
+  "highpassHz": 80,
+  "targetLufs": -14,
+  "truePeakCeiling": -1.5
+ },
+ "cuts": [
+  3.16,
+  3.64,
+  6.52,
+  8.04,
+  11.32,
+  13.2,
+  15.44,
+  16.44,
+  20.4,
+  21.64,
+  24.12,
+  29.72,
+  32.56,
+  36.4,
+  37.84
+ ],
+ "segments": [
+  {
+   "in": 0.72,
+   "out": 3.88,
+   "at": 0,
+   "length": 3.16,
+   "text": "Ahora, escribe lo que quieres, en español normal y dale Enter,"
+  },
+  {
+   "in": 4.24,
+   "out": 4.72,
+   "at": 3.16,
+   "length": 0.48,
+   "text": "por ejemplo, hazme una página web sencilla para una empresa de limpieza,"
+  },
+  {
+   "in": 5.04,
+   "out": 7.92,
+   "at": 3.64,
+   "length": 2.88,
+   "text": "por ejemplo, hazme una página web sencilla para una empresa de limpieza,"
+  },
+  {
+   "in": 8.12,
+   "out": 9.64,
+   "at": 6.52,
+   "length": 1.52,
+   "text": "con formulario para reservar."
+  },
+  {
+   "in": 9.96,
+   "out": 13.24,
+   "at": 8.04,
+   "length": 3.28,
+   "text": "En general, describe el resultado, no los pasos para llegar ahí."
+  },
+  {
+   "in": 13.72,
+   "out": 15.6,
+   "at": 11.32,
+   "length": 1.88,
+   "text": "Claude casi siempre resuelves aparte solo."
+  },
+  {
+   "in": 16.16,
+   "out": 18.4,
+   "at": 13.2,
+   "length": 2.24,
+   "text": "Por ejemplo, esta escena la hice con Codex,"
+  },
+  {
+   "in": 18.56,
+   "out": 19.56,
+   "at": 15.44,
+   "length": 1,
+   "text": "pero la idea es la misma."
+  },
+  {
+   "in": 20,
+   "out": 23.96,
+   "at": 16.44,
+   "length": 3.96,
+   "text": "La IA entró a Blender, armó el set en 3D y lo animo completo,"
+  },
+  {
+   "in": 24.12,
+   "out": 25.36,
+   "at": 20.4,
+   "length": 1.24,
+   "text": "con lo que le fui pidiendo."
+  },
+  {
+   "in": 25.56,
+   "out": 28.04,
+   "at": 21.64,
+   "length": 2.48,
+   "text": "Luego lo convertí vídeo y mira lo que salió."
+  },
+  {
+   "in": 28.16,
+   "out": 33.76,
+   "at": 24.12,
+   "length": 5.6,
+   "text": "Corre por el pasillo y abre el espejo. Y para una escuela armé una plataforma con sus alumnos y sus cursos,"
+  },
+  {
+   "in": 33.96,
+   "out": 36.8,
+   "at": 29.72,
+   "length": 2.84,
+   "text": "hasta con un vídeo que explica física. como este."
+  },
+  {
+   "in": 36.92,
+   "out": 40.76,
+   "at": 32.56,
+   "length": 3.84,
+   "text": "Si en algún momento algo va por mal camino, lo detienes con el botón de detener o"
+  },
+  {
+   "in": 40.96,
+   "out": 42.4,
+   "at": 36.4,
+   "length": 1.44,
+   "text": "le escribes una corrección,"
+  },
+  {
+   "in": 42.68,
+   "out": 45.08,
+   "at": 37.84,
+   "length": 2.4,
+   "text": "que se vea de lujo, como una página de Apple."
+  }
+ ],
+ "removed": [
+  {
+   "reason": "stutter",
+   "from": 35.21,
+   "to": 35.57,
+   "text": "física,"
+  }
+ ],
+ "pauses": [
+  {
+   "from": 0,
+   "to": 0.72
+  },
+  {
+   "from": 3.88,
+   "to": 4.24
+  },
+  {
+   "from": 7.92,
+   "to": 8.12
+  },
+  {
+   "from": 9.64,
+   "to": 9.96
+  },
+  {
+   "from": 13.44,
+   "to": 13.68
+  },
+  {
+   "from": 15.92,
+   "to": 16.12
+  },
+  {
+   "from": 18.4,
+   "to": 18.56
+  },
+  {
+   "from": 19.84,
+   "to": 19.96
+  },
+  {
+   "from": 23.96,
+   "to": 24.12
+  },
+  {
+   "from": 25.36,
+   "to": 25.56
+  },
+  {
+   "from": 28.04,
+   "to": 28.16
+  },
+  {
+   "from": 33.76,
+   "to": 33.96
+  },
+  {
+   "from": 36.8,
+   "to": 36.92
+  },
+  {
+   "from": 40.76,
+   "to": 40.96
+  },
+  {
+   "from": 42.4,
+   "to": 42.68
+  },
+  {
+   "from": 45.08,
+   "to": 45.2
+  }
+ ],
+ "levelling": {
+  "phrases": 18,
+  "spreadBefore": 4,
+  "spreadAfter": 0,
+  "maxUp": 6.1,
+  "maxDown": -1.1
+ },
+ "audio": {
+  "before": {
+   "lufs": -21.41,
+   "truePeak": -5.18,
+   "range": 3.1
+  },
+  "after": {
+   "lufs": -14.28,
+   "truePeak": -2.23,
+   "range": 2
+  }
+ },
+ "trims": [
+  {
+   "when": "2026-11-26T21:29:49.826Z",
+   "removed": [
+    [
+     3.64,
+     3.96
+    ],
+    [
+     11.64,
+     11.88
+    ],
+    [
+     13.76,
+     14.12
+    ],
+    [
+     17.36,
+     17.68
+    ]
+   ]
+  }
+ ]
+}

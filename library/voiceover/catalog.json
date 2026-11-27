@@ -1,0 +1,71 @@
+{
+  "id": "voiceover",
+  "title": "Voiceover",
+  "summary": "Narration generated with Kokoro, the free local voice the pipeline uses by default, so voices can be compared by ear.",
+  "usage": "Kokoro es la voz por defecto: em_alex en español (settings \"language\": \"es\"), af_maple en inglés (\"language\": \"en\"). No hace falta \"voice\" en el storyboard. Corre npm run voice <proyecto>. El tablero solo muestra las voces del idioma de tus settings.",
+  "groups": [
+    "Local (free)"
+  ],
+  "items": [
+    {
+      "id": "kokoro-em-alex",
+      "name": "Kokoro em_alex · español",
+      "group": "Local (free)",
+      "src": "samples/kokoro-em-alex.mp3",
+      "provider": "Kokoro (local)",
+      "voice": "em_alex",
+      "model": "Kokoro-82M v1.0",
+      "settings": "es-419",
+      "seconds": 4,
+      "wpm": null,
+      "script": "Hola, esta es una voz gratis en español que corre en tu computadora.",
+      "note": "Voz gratis en español.",
+      "language": "es"
+    },
+    {
+      "id": "kokoro-ef-dora",
+      "name": "Kokoro ef_dora · español",
+      "group": "Local (free)",
+      "src": "samples/kokoro-ef-dora.mp3",
+      "provider": "Kokoro (local)",
+      "voice": "ef_dora",
+      "model": "Kokoro-82M v1.0",
+      "settings": "es-419",
+      "seconds": 4,
+      "wpm": null,
+      "script": "Hola, esta es una voz gratis en español que corre en tu computadora.",
+      "note": "Voz gratis en español.",
+      "language": "es"
+    },
+    {
+      "id": "kokoro-af-maple-host",
+      "name": "Kokoro af_maple · host read",
+      "group": "Local (free)",
+      "src": "samples/kokoro-af-maple-host.mp3",
+      "provider": "Kokoro (local)",
+      "voice": "af_maple",
+      "model": "Kokoro-82M v1.1",
+      "settings": "default speed",
+      "seconds": 4,
+      "wpm": null,
+      "script": "Hello, this is a free voice that runs on your computer.",
+      "note": "Free local text-to-speech, no account or key needed.",
+      "language": "en"
+    },
+    {
+      "id": "kokoro-af-maple-fast",
+      "name": "Kokoro af_maple · fast read",
+      "group": "Local (free)",
+      "src": "samples/kokoro-af-maple-fast.mp3",
+      "provider": "Kokoro (local)",
+      "voice": "af_maple",
+      "model": "Kokoro-82M v1.1",
+      "settings": "speed 1.15",
+      "seconds": 4,
+      "wpm": null,
+      "script": "Hello, this is a free voice that runs on your computer.",
+      "note": "The same local voice pushed to about 183 words per minute.",
+      "language": "en"
+    }
+  ]
+}

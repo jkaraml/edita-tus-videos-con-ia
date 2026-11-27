@@ -1,0 +1,718 @@
+{
+ "language": "es",
+ "source": "full.wav",
+ "transcriber": "faster-whisper small (local)",
+ "duration": 43.955,
+ "words": [
+  {
+   "text": "Tuya",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "text": "ya",
+   "start": 0.42,
+   "end": 0.58
+  },
+  {
+   "text": "puede",
+   "start": 0.58,
+   "end": 0.78
+  },
+  {
+   "text": "editar",
+   "start": 0.78,
+   "end": 1.16
+  },
+  {
+   "text": "todos",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "text": "tus",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "text": "v\u00eddeos",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "text": "gratis,",
+   "start": 1.78,
+   "end": 2.3
+  },
+  {
+   "text": "as\u00ed",
+   "start": 2.66,
+   "end": 2.96
+  },
+  {
+   "text": "es",
+   "start": 2.96,
+   "end": 3.1
+  },
+  {
+   "text": "como",
+   "start": 3.1,
+   "end": 3.22
+  },
+  {
+   "text": "lo",
+   "start": 3.22,
+   "end": 3.36
+  },
+  {
+   "text": "uso.",
+   "start": 3.36,
+   "end": 3.58
+  },
+  {
+   "text": "Y",
+   "start": 4.04,
+   "end": 4.16
+  },
+  {
+   "text": "el",
+   "start": 4.16,
+   "end": 4.26
+  },
+  {
+   "text": "paso",
+   "start": 4.26,
+   "end": 4.42
+  },
+  {
+   "text": "que",
+   "start": 4.42,
+   "end": 4.6
+  },
+  {
+   "text": "hace",
+   "start": 4.6,
+   "end": 4.74
+  },
+  {
+   "text": "que",
+   "start": 4.74,
+   "end": 4.88
+  },
+  {
+   "text": "tus",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "text": "v\u00eddeos",
+   "start": 5.04,
+   "end": 5.3
+  },
+  {
+   "text": "se",
+   "start": 5.3,
+   "end": 5.52
+  },
+  {
+   "text": "vean",
+   "start": 5.52,
+   "end": 5.74
+  },
+  {
+   "text": "bien",
+   "start": 5.74,
+   "end": 5.9
+  },
+  {
+   "text": "es",
+   "start": 5.9,
+   "end": 6.7
+  },
+  {
+   "text": "el",
+   "start": 6.7,
+   "end": 6.84
+  },
+  {
+   "text": "que",
+   "start": 6.84,
+   "end": 6.98
+  },
+  {
+   "text": "casi",
+   "start": 6.98,
+   "end": 7.2
+  },
+  {
+   "text": "todos",
+   "start": 7.2,
+   "end": 7.46
+  },
+  {
+   "text": "se",
+   "start": 7.46,
+   "end": 7.62
+  },
+  {
+   "text": "saltan.",
+   "start": 7.62,
+   "end": 7.96
+  },
+  {
+   "text": "Paso",
+   "start": 8.26,
+   "end": 8.6
+  },
+  {
+   "text": "1,",
+   "start": 8.6,
+   "end": 8.8
+  },
+  {
+   "text": "abre",
+   "start": 9.06,
+   "end": 9.22
+  },
+  {
+   "text": "Claude",
+   "start": 9.22,
+   "end": 9.52
+  },
+  {
+   "text": "Code",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "text": "o",
+   "start": 9.76,
+   "end": 10.32
+  },
+  {
+   "text": "Codex",
+   "start": 10.32,
+   "end": 10.88
+  },
+  {
+   "text": "y",
+   "start": 10.88,
+   "end": 11.38
+  },
+  {
+   "text": "escribe,",
+   "start": 11.38,
+   "end": 11.7
+  },
+  {
+   "text": "instala",
+   "start": 11.82,
+   "end": 12.1
+  },
+  {
+   "text": "este",
+   "start": 12.1,
+   "end": 12.28
+  },
+  {
+   "text": "editor",
+   "start": 12.28,
+   "end": 12.54
+  },
+  {
+   "text": "de",
+   "start": 12.54,
+   "end": 12.68
+  },
+  {
+   "text": "v\u00eddeo,",
+   "start": 12.68,
+   "end": 12.9
+  },
+  {
+   "text": "instala",
+   "start": 13.28,
+   "end": 13.66
+  },
+  {
+   "text": "todo",
+   "start": 13.66,
+   "end": 13.9
+  },
+  {
+   "text": "por",
+   "start": 13.9,
+   "end": 14.12
+  },
+  {
+   "text": "ti.",
+   "start": 14.12,
+   "end": 14.32
+  },
+  {
+   "text": "Paso",
+   "start": 14.76,
+   "end": 15.04
+  },
+  {
+   "text": "2,",
+   "start": 15.04,
+   "end": 15.2
+  },
+  {
+   "text": "dile",
+   "start": 15.34,
+   "end": 15.46
+  },
+  {
+   "text": "qu\u00e9",
+   "start": 15.46,
+   "end": 15.64
+  },
+  {
+   "text": "quieres,",
+   "start": 15.64,
+   "end": 15.94
+  },
+  {
+   "text": "un",
+   "start": 16.44,
+   "end": 16.68
+  },
+  {
+   "text": "tema,",
+   "start": 16.68,
+   "end": 16.9
+  },
+  {
+   "text": "un",
+   "start": 17.18,
+   "end": 17.22
+  },
+  {
+   "text": "gui\u00f3n",
+   "start": 17.22,
+   "end": 17.42
+  },
+  {
+   "text": "o",
+   "start": 17.42,
+   "end": 17.56
+  },
+  {
+   "text": "un",
+   "start": 17.56,
+   "end": 17.68
+  },
+  {
+   "text": "v\u00eddeo",
+   "start": 17.68,
+   "end": 17.88
+  },
+  {
+   "text": "tuyo,",
+   "start": 17.88,
+   "end": 18.48
+  },
+  {
+   "text": "habl\u00e1ndole",
+   "start": 18.62,
+   "end": 19.06
+  },
+  {
+   "text": "a",
+   "start": 19.06,
+   "end": 19.14
+  },
+  {
+   "text": "tu",
+   "start": 19.14,
+   "end": 19.22
+  },
+  {
+   "text": "tel\u00e9fono.",
+   "start": 19.22,
+   "end": 19.6
+  },
+  {
+   "text": "Paso",
+   "start": 19.96,
+   "end": 20.3
+  },
+  {
+   "text": "3,",
+   "start": 20.3,
+   "end": 20.56
+  },
+  {
+   "text": "planea",
+   "start": 20.86,
+   "end": 21.12
+  },
+  {
+   "text": "todo",
+   "start": 21.12,
+   "end": 21.28
+  },
+  {
+   "text": "tu",
+   "start": 21.28,
+   "end": 21.44
+  },
+  {
+   "text": "v\u00eddeo,",
+   "start": 21.44,
+   "end": 21.74
+  },
+  {
+   "text": "escena",
+   "start": 22.2,
+   "end": 22.54
+  },
+  {
+   "text": "por",
+   "start": 22.54,
+   "end": 22.74
+  },
+  {
+   "text": "escena,",
+   "start": 22.74,
+   "end": 23.08
+  },
+  {
+   "text": "con",
+   "start": 23.58,
+   "end": 23.66
+  },
+  {
+   "text": "animaciones,",
+   "start": 23.66,
+   "end": 24.18
+  },
+  {
+   "text": "modos",
+   "start": 24.38,
+   "end": 24.52
+  },
+  {
+   "text": "subt\u00edtulos",
+   "start": 24.52,
+   "end": 24.96
+  },
+  {
+   "text": "y",
+   "start": 24.96,
+   "end": 25.12
+  },
+  {
+   "text": "efectos",
+   "start": 25.12,
+   "end": 25.46
+  },
+  {
+   "text": "de",
+   "start": 25.46,
+   "end": 25.58
+  },
+  {
+   "text": "sonido.",
+   "start": 25.58,
+   "end": 25.94
+  },
+  {
+   "text": "Paso",
+   "start": 26.22,
+   "end": 26.54
+  },
+  {
+   "text": "4,",
+   "start": 26.54,
+   "end": 26.78
+  },
+  {
+   "text": "abre",
+   "start": 27.14,
+   "end": 27.32
+  },
+  {
+   "text": "la",
+   "start": 27.32,
+   "end": 27.46
+  },
+  {
+   "text": "vista",
+   "start": 27.46,
+   "end": 27.6
+  },
+  {
+   "text": "previa,",
+   "start": 27.6,
+   "end": 28.0
+  },
+  {
+   "text": "mira",
+   "start": 28.44,
+   "end": 28.68
+  },
+  {
+   "text": "c\u00f3mo",
+   "start": 28.68,
+   "end": 28.9
+  },
+  {
+   "text": "se",
+   "start": 28.9,
+   "end": 29.06
+  },
+  {
+   "text": "ve",
+   "start": 29.06,
+   "end": 29.22
+  },
+  {
+   "text": "y",
+   "start": 29.22,
+   "end": 29.82
+  },
+  {
+   "text": "deja",
+   "start": 29.82,
+   "end": 30.02
+  },
+  {
+   "text": "una",
+   "start": 30.02,
+   "end": 30.16
+  },
+  {
+   "text": "nota",
+   "start": 30.16,
+   "end": 30.34
+  },
+  {
+   "text": "en",
+   "start": 30.34,
+   "end": 30.48
+  },
+  {
+   "text": "la",
+   "start": 30.48,
+   "end": 30.56
+  },
+  {
+   "text": "escena",
+   "start": 30.56,
+   "end": 30.82
+  },
+  {
+   "text": "que",
+   "start": 30.82,
+   "end": 30.96
+  },
+  {
+   "text": "no",
+   "start": 30.96,
+   "end": 31.08
+  },
+  {
+   "text": "te",
+   "start": 31.08,
+   "end": 31.2
+  },
+  {
+   "text": "guste",
+   "start": 31.2,
+   "end": 31.7
+  },
+  {
+   "text": "arregla",
+   "start": 31.7,
+   "end": 32.46
+  },
+  {
+   "text": "solo",
+   "start": 32.46,
+   "end": 32.62
+  },
+  {
+   "text": "esa",
+   "start": 32.62,
+   "end": 32.8
+  },
+  {
+   "text": "escena",
+   "start": 32.8,
+   "end": 33.12
+  },
+  {
+   "text": "paso",
+   "start": 33.12,
+   "end": 33.62
+  },
+  {
+   "text": "5",
+   "start": 33.62,
+   "end": 33.9
+  },
+  {
+   "text": "presiona",
+   "start": 33.9,
+   "end": 34.38
+  },
+  {
+   "text": "hacer",
+   "start": 34.38,
+   "end": 34.6
+  },
+  {
+   "text": "mi",
+   "start": 34.6,
+   "end": 34.78
+  },
+  {
+   "text": "v\u00eddeo",
+   "start": 34.78,
+   "end": 35.06
+  },
+  {
+   "text": "revisa",
+   "start": 35.06,
+   "end": 35.8
+  },
+  {
+   "text": "que",
+   "start": 35.8,
+   "end": 35.92
+  },
+  {
+   "text": "ning\u00fan",
+   "start": 35.92,
+   "end": 36.12
+  },
+  {
+   "text": "texto",
+   "start": 36.12,
+   "end": 36.42
+  },
+  {
+   "text": "te",
+   "start": 36.42,
+   "end": 36.6
+  },
+  {
+   "text": "tape",
+   "start": 36.6,
+   "end": 36.78
+  },
+  {
+   "text": "la",
+   "start": 36.78,
+   "end": 36.92
+  },
+  {
+   "text": "cara",
+   "start": 36.92,
+   "end": 37.14
+  },
+  {
+   "text": "y",
+   "start": 37.14,
+   "end": 37.64
+  },
+  {
+   "text": "si",
+   "start": 37.64,
+   "end": 37.72
+  },
+  {
+   "text": "quieres",
+   "start": 37.72,
+   "end": 37.92
+  },
+  {
+   "text": "algo",
+   "start": 37.92,
+   "end": 38.14
+  },
+  {
+   "text": "distinto",
+   "start": 38.14,
+   "end": 38.62
+  },
+  {
+   "text": "deja",
+   "start": 38.62,
+   "end": 38.84
+  },
+  {
+   "text": "una",
+   "start": 38.84,
+   "end": 39.02
+  },
+  {
+   "text": "nota",
+   "start": 39.02,
+   "end": 39.34
+  },
+  {
+   "text": "ahora",
+   "start": 39.34,
+   "end": 39.94
+  },
+  {
+   "text": "t\u00fa",
+   "start": 39.94,
+   "end": 40.14
+  },
+  {
+   "text": "diriges",
+   "start": 40.14,
+   "end": 40.58
+  },
+  {
+   "text": "no",
+   "start": 40.58,
+   "end": 41.26
+  },
+  {
+   "text": "editas",
+   "start": 41.26,
+   "end": 41.66
+  },
+  {
+   "text": "comenta",
+   "start": 41.66,
+   "end": 42.48
+  },
+  {
+   "text": "v\u00eddeo",
+   "start": 42.48,
+   "end": 42.72
+  },
+  {
+   "text": "y",
+   "start": 42.72,
+   "end": 42.92
+  },
+  {
+   "text": "te",
+   "start": 42.92,
+   "end": 43.02
+  },
+  {
+   "text": "mando",
+   "start": 43.02,
+   "end": 43.26
+  },
+  {
+   "text": "la",
+   "start": 43.26,
+   "end": 43.36
+  },
+  {
+   "text": "liga",
+   "start": 43.36,
+   "end": 43.62
+  }
+ ]
+}

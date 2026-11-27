@@ -1,0 +1,908 @@
+{
+  "provider": "recorded",
+  "note": "Voz de Julián (ElevenLabs), ya grabada para este ejemplo. npm run voice la rehace gratis con Kokoro em_alex (storyboard.json).",
+  "shots": {
+    "hook": {
+      "text": "Tu IA ya puede editar todos tus videos gratis.",
+      "file": "hook.wav",
+      "duration": 2.592,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 0.0,
+          "end": 0.232
+        },
+        {
+          "text": "IA",
+          "start": 0.29,
+          "end": 0.43
+        },
+        {
+          "text": "ya",
+          "start": 0.499,
+          "end": 0.58
+        },
+        {
+          "text": "puede",
+          "start": 0.627,
+          "end": 0.871
+        },
+        {
+          "text": "editar",
+          "start": 0.894,
+          "end": 1.207
+        },
+        {
+          "text": "todos",
+          "start": 1.265,
+          "end": 1.416
+        },
+        {
+          "text": "tus",
+          "start": 1.463,
+          "end": 1.567
+        },
+        {
+          "text": "videos",
+          "start": 1.614,
+          "end": 1.858
+        },
+        {
+          "text": "gratis.",
+          "start": 1.892,
+          "end": 2.601
+        }
+      ]
+    },
+    "how": {
+      "text": "Así es como lo uso.",
+      "file": "how.wav",
+      "duration": 1.34,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Así",
+          "start": 0.0,
+          "end": 0.395
+        },
+        {
+          "text": "es",
+          "start": 0.418,
+          "end": 0.464
+        },
+        {
+          "text": "como",
+          "start": 0.511,
+          "end": 0.685
+        },
+        {
+          "text": "lo",
+          "start": 0.72,
+          "end": 0.789
+        },
+        {
+          "text": "uso.",
+          "start": 0.836,
+          "end": 1.347
+        }
+      ]
+    },
+    "skip": {
+      "text": "Y el paso que hace que tus videos se vean bien",
+      "file": "skip.wav",
+      "duration": 2.449,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Y",
+          "start": 0.0,
+          "end": 0.197
+        },
+        {
+          "text": "el",
+          "start": 0.255,
+          "end": 0.302
+        },
+        {
+          "text": "paso",
+          "start": 0.383,
+          "end": 0.58
+        },
+        {
+          "text": "que",
+          "start": 0.627,
+          "end": 0.697
+        },
+        {
+          "text": "hace",
+          "start": 0.72,
+          "end": 0.848
+        },
+        {
+          "text": "que",
+          "start": 0.894,
+          "end": 0.964
+        },
+        {
+          "text": "tus",
+          "start": 1.01,
+          "end": 1.149
+        },
+        {
+          "text": "videos",
+          "start": 1.196,
+          "end": 1.463
+        },
+        {
+          "text": "se",
+          "start": 1.486,
+          "end": 1.567
+        },
+        {
+          "text": "vean",
+          "start": 1.614,
+          "end": 1.8
+        },
+        {
+          "text": "bien",
+          "start": 1.858,
+          "end": 2.461
+        }
+      ]
+    },
+    "skipped": {
+      "text": "es el que casi todos se saltan.",
+      "file": "skipped.wav",
+      "duration": 1.849,
+      "timing": "model",
+      "words": [
+        {
+          "text": "es",
+          "start": 0.0,
+          "end": 0.325
+        },
+        {
+          "text": "el",
+          "start": 0.406,
+          "end": 0.476
+        },
+        {
+          "text": "que",
+          "start": 0.546,
+          "end": 0.627
+        },
+        {
+          "text": "casi",
+          "start": 0.673,
+          "end": 0.871
+        },
+        {
+          "text": "todos",
+          "start": 0.929,
+          "end": 1.126
+        },
+        {
+          "text": "se",
+          "start": 1.149,
+          "end": 1.242
+        },
+        {
+          "text": "saltan.",
+          "start": 1.289,
+          "end": 1.858
+        }
+      ]
+    },
+    "one": {
+      "text": "Paso uno. Abre Claude Code,",
+      "file": "one.wav",
+      "duration": 1.846,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Paso",
+          "start": 0.0,
+          "end": 0.383
+        },
+        {
+          "text": "uno.",
+          "start": 0.441,
+          "end": 0.731
+        },
+        {
+          "text": "Abre",
+          "start": 0.801,
+          "end": 1.057
+        },
+        {
+          "text": "Claude",
+          "start": 1.091,
+          "end": 1.3
+        },
+        {
+          "text": "Code,",
+          "start": 1.358,
+          "end": 1.858
+        }
+      ]
+    },
+    "chatgpt": {
+      "text": "o Codex,",
+      "file": "chatgpt.wav",
+      "duration": 1.061,
+      "timing": "model",
+      "words": [
+        {
+          "text": "o",
+          "start": 0.0,
+          "end": 0.221
+        },
+        {
+          "text": "Codex,",
+          "start": 0.267,
+          "end": 1.068
+        }
+      ]
+    },
+    "type": {
+      "text": "y escribe: instala este editor de video.",
+      "file": "type.wav",
+      "duration": 2.043,
+      "timing": "model",
+      "words": [
+        {
+          "text": "y",
+          "start": 0.0,
+          "end": 0.209
+        },
+        {
+          "text": "escribe:",
+          "start": 0.267,
+          "end": 0.662
+        },
+        {
+          "text": "instala",
+          "start": 0.697,
+          "end": 1.022
+        },
+        {
+          "text": "este",
+          "start": 1.045,
+          "end": 1.184
+        },
+        {
+          "text": "editor",
+          "start": 1.207,
+          "end": 1.474
+        },
+        {
+          "text": "de",
+          "start": 1.509,
+          "end": 1.567
+        },
+        {
+          "text": "video.",
+          "start": 1.602,
+          "end": 2.043
+        }
+      ]
+    },
+    "install": {
+      "text": "Instala todo por ti.",
+      "file": "install.wav",
+      "duration": 1.481,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Instala",
+          "start": 0.0,
+          "end": 0.534
+        },
+        {
+          "text": "todo",
+          "start": 0.592,
+          "end": 0.778
+        },
+        {
+          "text": "por",
+          "start": 0.836,
+          "end": 0.964
+        },
+        {
+          "text": "ti.",
+          "start": 1.033,
+          "end": 1.486
+        }
+      ]
+    },
+    "two": {
+      "text": "Paso dos. Dile qué quieres.",
+      "file": "two.wav",
+      "duration": 1.712,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Paso",
+          "start": 0.0,
+          "end": 0.383
+        },
+        {
+          "text": "dos.",
+          "start": 0.43,
+          "end": 0.627
+        },
+        {
+          "text": "Dile",
+          "start": 0.673,
+          "end": 0.882
+        },
+        {
+          "text": "qué",
+          "start": 0.929,
+          "end": 1.01
+        },
+        {
+          "text": "quieres.",
+          "start": 1.068,
+          "end": 1.718
+        }
+      ]
+    },
+    "inputs": {
+      "text": "Un tema, un guion o un video tuyo",
+      "file": "inputs.wav",
+      "duration": 2.177,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.0,
+          "end": 0.325
+        },
+        {
+          "text": "tema,",
+          "start": 0.383,
+          "end": 0.708
+        },
+        {
+          "text": "un",
+          "start": 0.766,
+          "end": 0.824
+        },
+        {
+          "text": "guion",
+          "start": 0.882,
+          "end": 1.103
+        },
+        {
+          "text": "o",
+          "start": 1.161,
+          "end": 1.184
+        },
+        {
+          "text": "un",
+          "start": 1.242,
+          "end": 1.3
+        },
+        {
+          "text": "video",
+          "start": 1.347,
+          "end": 1.602
+        },
+        {
+          "text": "tuyo",
+          "start": 1.637,
+          "end": 2.183
+        }
+      ]
+    },
+    "phone": {
+      "text": "hablándole a tu teléfono.",
+      "file": "phone.wav",
+      "duration": 1.387,
+      "timing": "model",
+      "words": [
+        {
+          "text": "hablándole",
+          "start": 0.0,
+          "end": 0.534
+        },
+        {
+          "text": "a",
+          "start": 0.557,
+          "end": 0.58
+        },
+        {
+          "text": "tu",
+          "start": 0.627,
+          "end": 0.697
+        },
+        {
+          "text": "teléfono.",
+          "start": 0.731,
+          "end": 1.393
+        }
+      ]
+    },
+    "three": {
+      "text": "Paso tres. Planea todo tu video,",
+      "file": "three.wav",
+      "duration": 2.17,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Paso",
+          "start": 0.0,
+          "end": 0.372
+        },
+        {
+          "text": "tres.",
+          "start": 0.418,
+          "end": 0.789
+        },
+        {
+          "text": "Planea",
+          "start": 0.906,
+          "end": 1.219
+        },
+        {
+          "text": "todo",
+          "start": 1.265,
+          "end": 1.405
+        },
+        {
+          "text": "tu",
+          "start": 1.451,
+          "end": 1.533
+        },
+        {
+          "text": "video,",
+          "start": 1.567,
+          "end": 2.183
+        }
+      ]
+    },
+    "scenes": {
+      "text": "escena por escena,",
+      "file": "scenes.wav",
+      "duration": 1.293,
+      "timing": "model",
+      "words": [
+        {
+          "text": "escena",
+          "start": 0.0,
+          "end": 0.488
+        },
+        {
+          "text": "por",
+          "start": 0.534,
+          "end": 0.662
+        },
+        {
+          "text": "escena,",
+          "start": 0.697,
+          "end": 1.3
+        }
+      ]
+    },
+    "extras": {
+      "text": "con animaciones, subtítulos y efectos de sonido.",
+      "file": "extras.wav",
+      "duration": 2.831,
+      "timing": "model",
+      "words": [
+        {
+          "text": "con",
+          "start": 0.0,
+          "end": 0.255
+        },
+        {
+          "text": "animaciones,",
+          "start": 0.313,
+          "end": 0.975
+        },
+        {
+          "text": "subtítulos",
+          "start": 1.126,
+          "end": 1.637
+        },
+        {
+          "text": "y",
+          "start": 1.683,
+          "end": 1.707
+        },
+        {
+          "text": "efectos",
+          "start": 1.741,
+          "end": 2.101
+        },
+        {
+          "text": "de",
+          "start": 2.136,
+          "end": 2.183
+        },
+        {
+          "text": "sonido.",
+          "start": 2.229,
+          "end": 2.833
+        }
+      ]
+    },
+    "four": {
+      "text": "Paso cuatro. Abre la vista previa,",
+      "file": "four.wav",
+      "duration": 2.128,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Paso",
+          "start": 0.0,
+          "end": 0.325
+        },
+        {
+          "text": "cuatro.",
+          "start": 0.36,
+          "end": 0.743
+        },
+        {
+          "text": "Abre",
+          "start": 0.952,
+          "end": 1.149
+        },
+        {
+          "text": "la",
+          "start": 1.196,
+          "end": 1.254
+        },
+        {
+          "text": "vista",
+          "start": 1.277,
+          "end": 1.463
+        },
+        {
+          "text": "previa,",
+          "start": 1.498,
+          "end": 2.136
+        }
+      ]
+    },
+    "play": {
+      "text": "mira cómo se ve,",
+      "file": "play.wav",
+      "duration": 1.198,
+      "timing": "model",
+      "words": [
+        {
+          "text": "mira",
+          "start": 0.0,
+          "end": 0.372
+        },
+        {
+          "text": "cómo",
+          "start": 0.418,
+          "end": 0.604
+        },
+        {
+          "text": "se",
+          "start": 0.639,
+          "end": 0.72
+        },
+        {
+          "text": "ve,",
+          "start": 0.766,
+          "end": 1.207
+        }
+      ]
+    },
+    "change": {
+      "text": "y deja una nota en la escena que no te guste.",
+      "file": "change.wav",
+      "duration": 2.368,
+      "timing": "model",
+      "words": [
+        {
+          "text": "y",
+          "start": 0.0,
+          "end": 0.255
+        },
+        {
+          "text": "deja",
+          "start": 0.313,
+          "end": 0.476
+        },
+        {
+          "text": "una",
+          "start": 0.499,
+          "end": 0.627
+        },
+        {
+          "text": "nota",
+          "start": 0.673,
+          "end": 0.836
+        },
+        {
+          "text": "en",
+          "start": 0.859,
+          "end": 0.917
+        },
+        {
+          "text": "la",
+          "start": 0.952,
+          "end": 0.998
+        },
+        {
+          "text": "escena",
+          "start": 1.022,
+          "end": 1.289
+        },
+        {
+          "text": "que",
+          "start": 1.335,
+          "end": 1.405
+        },
+        {
+          "text": "no",
+          "start": 1.451,
+          "end": 1.521
+        },
+        {
+          "text": "te",
+          "start": 1.579,
+          "end": 1.66
+        },
+        {
+          "text": "guste.",
+          "start": 1.695,
+          "end": 2.368
+        }
+      ]
+    },
+    "fixes": {
+      "text": "Arregla solo esa escena.",
+      "file": "fixes.wav",
+      "duration": 1.426,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Arregla",
+          "start": 0.0,
+          "end": 0.534
+        },
+        {
+          "text": "solo",
+          "start": 0.58,
+          "end": 0.789
+        },
+        {
+          "text": "esa",
+          "start": 0.813,
+          "end": 0.906
+        },
+        {
+          "text": "escena.",
+          "start": 0.929,
+          "end": 1.44
+        }
+      ]
+    },
+    "five": {
+      "text": "Paso cinco. Presiona Hacer mi video.",
+      "file": "five.wav",
+      "duration": 2.035,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Paso",
+          "start": 0.0,
+          "end": 0.337
+        },
+        {
+          "text": "cinco.",
+          "start": 0.372,
+          "end": 0.697
+        },
+        {
+          "text": "Presiona",
+          "start": 0.731,
+          "end": 1.068
+        },
+        {
+          "text": "Hacer",
+          "start": 1.091,
+          "end": 1.324
+        },
+        {
+          "text": "mi",
+          "start": 1.37,
+          "end": 1.451
+        },
+        {
+          "text": "video.",
+          "start": 1.486,
+          "end": 2.043
+        }
+      ]
+    },
+    "face": {
+      "text": "Revisa que ningún texto te tape la cara.",
+      "file": "face.wav",
+      "duration": 2.036,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Revisa",
+          "start": 0.0,
+          "end": 0.441
+        },
+        {
+          "text": "que",
+          "start": 0.488,
+          "end": 0.557
+        },
+        {
+          "text": "ningún",
+          "start": 0.592,
+          "end": 0.813
+        },
+        {
+          "text": "texto",
+          "start": 0.871,
+          "end": 1.103
+        },
+        {
+          "text": "te",
+          "start": 1.149,
+          "end": 1.219
+        },
+        {
+          "text": "tape",
+          "start": 1.265,
+          "end": 1.463
+        },
+        {
+          "text": "la",
+          "start": 1.498,
+          "end": 1.567
+        },
+        {
+          "text": "cara.",
+          "start": 1.614,
+          "end": 2.043
+        }
+      ]
+    },
+    "note": {
+      "text": "Y si quieres algo distinto, deja una nota.",
+      "file": "note.wav",
+      "duration": 2.227,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Y",
+          "start": 0.0,
+          "end": 0.197
+        },
+        {
+          "text": "si",
+          "start": 0.244,
+          "end": 0.313
+        },
+        {
+          "text": "quieres",
+          "start": 0.36,
+          "end": 0.557
+        },
+        {
+          "text": "algo",
+          "start": 0.615,
+          "end": 0.778
+        },
+        {
+          "text": "distinto,",
+          "start": 0.824,
+          "end": 1.265
+        },
+        {
+          "text": "deja",
+          "start": 1.289,
+          "end": 1.451
+        },
+        {
+          "text": "una",
+          "start": 1.486,
+          "end": 1.637
+        },
+        {
+          "text": "nota.",
+          "start": 1.683,
+          "end": 2.229
+        }
+      ]
+    },
+    "director": {
+      "text": "Ahora tú diriges.",
+      "file": "director.wav",
+      "duration": 1.34,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Ahora",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "text": "tú",
+          "start": 0.406,
+          "end": 0.499
+        },
+        {
+          "text": "diriges.",
+          "start": 0.546,
+          "end": 1.347
+        }
+      ]
+    },
+    "editor": {
+      "text": "No editas.",
+      "file": "editor.wav",
+      "duration": 1.068,
+      "timing": "model",
+      "words": [
+        {
+          "text": "No",
+          "start": 0.0,
+          "end": 0.279
+        },
+        {
+          "text": "editas.",
+          "start": 0.325,
+          "end": 1.068
+        }
+      ]
+    },
+    "cta": {
+      "text": "Comenta VIDEO y te mando la liga.",
+      "file": "cta.wav",
+      "duration": 1.898,
+      "timing": "model",
+      "words": [
+        {
+          "text": "Comenta",
+          "start": 0.0,
+          "end": 0.476
+        },
+        {
+          "text": "VIDEO",
+          "start": 0.511,
+          "end": 0.778
+        },
+        {
+          "text": "y",
+          "start": 0.813,
+          "end": 0.848
+        },
+        {
+          "text": "te",
+          "start": 0.906,
+          "end": 0.964
+        },
+        {
+          "text": "mando",
+          "start": 1.01,
+          "end": 1.219
+        },
+        {
+          "text": "la",
+          "start": 1.265,
+          "end": 1.335
+        },
+        {
+          "text": "liga.",
+          "start": 1.382,
+          "end": 1.904
+        }
+      ]
+    }
+  }
+}

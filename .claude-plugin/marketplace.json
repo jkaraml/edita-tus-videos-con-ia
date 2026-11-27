@@ -1,0 +1,16 @@
+{
+  "name": "contentskills",
+  "owner": {
+    "name": "Julián (GoodJuju)"
+  },
+  "plugins": [
+    {
+      "name": "contentskills",
+      "source": "./",
+      "description": "ContentSkills: videos made locally, plus skills for writing, grading, repurposing and scheduling posts."
+    }
+  ],
+  "metadata": {
+    "description": "ContentSkills: skills for making short vertical videos with a coding agent."
+  }
+}

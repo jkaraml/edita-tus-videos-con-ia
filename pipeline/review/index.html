@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisión · Editor de video</title>
+<link rel="stylesheet" href="/dashboard/style.css">
+<link rel="stylesheet" href="review.css">
+<link rel="stylesheet" href="/dashboard/theme-studio.css">
+</head>
+<body class="review">
+<header id="bar">
+  <a class="back" href="/dashboard/">← Tablero</a>
+  <div class="what"><span class="eyebrow">Revisión</span><b id="title">Cargando…</b></div>
+  <span class="grow"></span>
+  <span id="counts" hidden></span>
+  <label class="field" id="version-field" hidden>Viendo <select id="version" aria-label="Qué versión ver"></select></label>
+  <span id="older" hidden></span>
+  <button id="remake" class="remake" hidden title="Claude aplica todas las notas abiertas y hace una versión nueva (esta se guarda)">Hacer una versión nueva</button>
+  <button id="finish" class="finish" hidden title="¿Te gusta? Guarda esta versión como tu video final y la descarga">Terminar video ✓</button>
+  <span id="final" class="final-badge" hidden><b>✓ Terminado</b><a id="final-dl" class="dl" href="#" download>Descargar video ↓</a><button id="reopen" title="Regresarlo a edición">Seguir editando</button></span>
+  <a class="link" id="draft-link" href="/pipeline/draft/" hidden>Borrador →</a>
+  <a class="link" id="all-link" href="/pipeline/review/" hidden>Todos los proyectos</a>
+</header>
+
+<div id="list" hidden></div>
+<aside id="apply" hidden aria-live="polite">
+  <button id="apply-close" aria-label="Ocultar">×</button>
+  <b id="apply-title"></b>
+  <p id="apply-last"></p>
+  <details id="apply-more"><summary>Qué está haciendo Claude (también en la terminal que corre npm run dashboard)</summary><pre id="apply-log"></pre></details>
+</aside>
+
+<div id="app" hidden>
+  <div id="stage">
+    <div id="screen">
+      <video id="video" playsinline preload="auto"></video>
+      <div id="novideo" hidden></div>
+      <div id="now"></div>
+    </div>
+    <div id="scrub"><input id="seek" type="range" min="0" max="1" step="0.001" value="0" aria-label="Recorrer"><output id="clock">0.00 s</output></div>
+    <div id="transport">
+      <button id="back1" title="Un cuadro atrás (←)" aria-label="Un cuadro atrás">◂</button>
+      <button id="play" class="primary" title="Reproducir / pausa (espacio)">Reproducir</button>
+      <button id="fwd1" title="Un cuadro adelante (→)" aria-label="Un cuadro adelante">▸</button>
+      <span class="grow"></span>
+      <button id="loop" aria-pressed="false" title="Repetir la selección (L)">Repetir</button>
+      <button id="mute" aria-pressed="false" title="Silenciar">Sonido</button>
+      <select id="speed" aria-label="Velocidad" title="Velocidad">
+        <option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="side">
+    <div id="top">
+      <div id="inspector" class="panel">
+        <div class="head"><span class="eyebrow">Nota nueva</span><button id="clear" class="quiet" hidden title="Limpiar la selección (Esc)">Limpiar</button></div>
+        <div id="selection"></div>
+        <form id="composer" hidden>
+          <textarea id="note" rows="2" placeholder="¿Qué cambiamos? Ej.: haz más grande esta gráfica" aria-label="Nota"></textarea>
+          <div id="shots" class="shots" hidden></div>
+          <div class="row"><button type="button" id="save-apply" class="primary" title="⌘↵ · Guarda la nota y deja que Claude cambie solo esta parte. Sigue revisando: se pueden cambiar otras partes al mismo tiempo.">Arreglar ahora</button><button type="submit" id="save" title="Guarda la nota en pendientes sin cambiar el video todavía" class="quiet">Guardar nota</button><button type="button" id="shot" class="quiet" title="Agrega el cuadro en pantalla a esta nota (se guarda en review-shots/)">Agregar captura</button><button type="button" id="cancel" class="quiet" hidden>Cancelar</button><span class="hint" id="composer-hint">⌘↵ para arreglar ahora</span></div>
+        </form>
+        <div id="here"></div>
+      </div>
+      <div id="marks" class="panel">
+        <div class="head"><span class="eyebrow">Notas</span><span id="mark-count" class="count"></span><span class="grow"></span>
+          <div class="chips small" id="filter"><button class="chip" data-filter="open" aria-pressed="true">Pendientes</button><button class="chip" data-filter="all" aria-pressed="false">Todas</button></div></div>
+        <div id="mark-list"></div>
+        <details id="history" class="history" hidden><summary>Cambios que puedes deshacer <span id="history-count"></span></summary><ol id="history-list"></ol></details>
+      </div>
+    </div>
+    <div id="timeline" class="panel">
+      <div class="toolbar">
+        <span class="eyebrow">Línea de tiempo</span>
+        <button id="range-mode" aria-pressed="false" title="Arrastra en la línea de tiempo para elegir un tramo (o mayús y arrastra)">Marcar tramo</button>
+        <span id="trim-tools"><button type="button" id="trim-head" title="Corta del inicio de esta escena hasta donde vas">✂ Cortar inicio → aquí</button><button type="button" id="trim-tail" title="Corta de donde vas al final de esta escena">✂ Cortar aquí → final</button></span>
+        <span id="trimbar" hidden><span id="trim-sum"></span><button id="trim-apply" class="primary" title="Quita esto del video ahora (unos segundos). Cada gráfico se queda en su palabra; nada se rehace.">Aplicar cortes</button><button id="trim-reset" class="quiet">Deshacer</button></span>
+        <span id="trim-status" hidden></span>
+        <span class="hint" id="keys">Clic en una sección · mayús y arrastra un tramo · doble clic en un elemento · espacio · ←/→ cuadro · ↑/↓ sección · M marcar · L repetir</span>
+        <span class="grow"></span>
+        <button type="button" id="rows-toggle" aria-pressed="false" title="Ver todas las filas (gráficos, encuadre, zooms, sonidos, subtítulos, palabras) o solo secciones y efectos">Ver todas las filas</button>
+        <label class="field">Acercar <input id="zoom" type="range" min="1" max="12" step="0.1" value="1" aria-label="Acercar la línea de tiempo"></label>
+      </div>
+      <div id="tl">
+        <div id="labels"></div>
+        <div id="scroll"><div id="track"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="toast" hidden></div>
+<script type="module" src="review.js"></script>
+</body>
+</html>
